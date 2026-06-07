@@ -1,7 +1,6 @@
 `cyber_bullying.ipynb` is the core ML notebook for this project.
 
-- Current location: project root (`cyber_bullying.ipynb`)
-- Intended location (optional): move/copy into this folder as `notebooks/cyber_bullying.ipynb`
+- Current location: `notebooks/cyber_bullying.ipynb`
 
 The notebook is responsible for:
 - Dataset download to `datasets/raw/`
@@ -9,4 +8,16 @@ The notebook is responsible for:
 - Training + evaluation
 - Chart export to `outputs/`
 - Model export to `saved_models/`
+
+Install the core notebook dependencies with:
+
+```bash
+pip install -r notebooks/requirements.txt
+```
+
+For the optional DistilBERT/transformer section, install:
+
+```bash
+pip install -r notebooks/requirements-transformer.txt
+```
 

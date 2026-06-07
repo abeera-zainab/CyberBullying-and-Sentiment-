@@ -2,7 +2,7 @@
 
 This project is a Final Year Project–style **research dashboard** that combines:
 
-- **Data Science / ML (Notebook-first)**: `cyber_bullying.ipynb` remains the primary ML implementation (EDA, preprocessing, training, evaluation, visualization export).
+- **Data Science / ML (Notebook-first)**: `notebooks/cyber_bullying.ipynb` remains the primary ML implementation (EDA, preprocessing, training, evaluation, visualization export).
 - **Backend (FastAPI)**: Loads notebook-exported models/artifacts and serves real predictions + metrics + charts.
 - **Frontend (Next.js 15)**: Professional analytics portal UI (not a chat UI) that visualizes notebook outputs.
 
@@ -22,18 +22,29 @@ project-root/
    └── images/
 ```
 
-> Note: Your current notebook lives at `cyber_bullying.ipynb` (repo root). The `notebooks/` folder is kept for the intended structure.
+> Note: Your current notebook lives at `notebooks/cyber_bullying.ipynb`.
 
 ## First-time setup (recommended order)
 
 1. **Run the notebook**
-   - Open `cyber_bullying.ipynb`
+   - Install notebook dependencies:
+
+```bash
+pip install -r notebooks/requirements.txt
+```
+
+   - Open `notebooks/cyber_bullying.ipynb`
    - Run all cells
    - This will:
      - Download dataset to `datasets/raw/`
      - Save cleaned dataset to `datasets/processed/`
      - Export charts to `outputs/`
      - Save models to `saved_models/`
+   - Optional transformer baseline:
+
+```bash
+pip install -r notebooks/requirements-transformer.txt
+```
 
 2. **Start backend**
 
