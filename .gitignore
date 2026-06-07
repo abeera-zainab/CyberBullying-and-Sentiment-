@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / Next
+node_modules/
+.next/
+out/
+dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Data & outputs (keep structure, ignore large artifacts)
+datasets/raw/*.csv
+datasets/processed/*.csv
+outputs/*.png
+outputs/*.json
+saved_models/*.pkl
+
